@@ -40,4 +40,19 @@ export async function updateNote(req,res){
       } catch (error) {
         res.status(401).json({message:"Error updating note"})
       }
-    }   
+    } 
+    
+    export async function getNoteById(req,res){
+      try {
+        const id=req.params.id
+        const note=await noteModel.findById(id)
+        if(!note){
+          return res.status(401).json({message:"Note not found "})
+        }
+        return res.status(201).json({message:"Note fetched successfully!"})
+        
+      } catch (error) {
+        console.error(error);
+        return res.status(401).json({message:"Error finding note"})
+      }
+    }

@@ -51,12 +51,12 @@ function CreateNote() {
               <form onSubmit={handleSubmit}>
                 <div className="form-control mb-4">
                   <label className="label">
-                    <span className="label-text">Title</span>
+                    <span className="label-text block ">Title</span>
                   </label>
                   <input
                     type="text"
                     placeholder="Note Title"
-                    className="input input-bordered"
+                    className="input input-bordered rounded block container"
                     value={title}
                     onChange={(e) => setTitle(e.target.value)}
                   />
@@ -64,11 +64,11 @@ function CreateNote() {
 
                 <div className="form-control mb-4">
                   <label className="label">
-                    <span className="label-text">Content</span>
+                    <span className="label-text block ">Content</span>
                   </label>
                   <textarea
                     placeholder="Write your note here..."
-                    className="textarea textarea-bordered h-32"
+                    className="textarea textarea-bordered h-32 block container" 
                     value={content}
                     onChange={(e) => setContent(e.target.value)}
                   />

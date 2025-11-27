@@ -22,7 +22,7 @@ import toast from "react-hot-toast"
         }
     }
     return (
-    <Link to={`/notoes/${note._id}`} classname="card bg-base-100 hover:shadow-lg transistion-all duration-200 border-t-400 border-solid border-[#00FF9D] ">
+    <Link to={`/notes/${note._id}`} classname="card bg-base-100 hover:shadow-lg transistion-all duration-200 border-t-400 border-solid border-[#00FF9D] ">
     <div className="card-body">
         <h1 className="card-title text-base-content ">
             {note.title}
